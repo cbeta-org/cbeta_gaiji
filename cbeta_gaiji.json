@@ -166961,6 +166961,8 @@
   },
   "CB32319": {
     "composition": "[網-亡+(└@人)]",
+    "norm_big5_char": "網",
+    "moe_variant_id": "A03137-002",
     "pua": "U+F7E3F"
   },
   "CB32321": {
@@ -182650,5 +182652,23 @@
     "composition": "[魅-未+巠]",
     "moe_variant_id": "C17093",
     "pua": "U+F88DD"
+  },
+  "CB35038": {
+    "unicode": "2A38A",
+    "uni_char": "𪎊",
+    "composition": "[(素-糸+ㄆ)*少]",
+    "pua": "U+F88DE"
+  },
+  "CB35040": {
+    "composition": "[窮-弓+臬]",
+    "pua": "U+F88E0"
+  },
+  "CB35041": {
+    "unicode": "284EC",
+    "uni_char": "𨓬",
+    "composition": "[這-言+沓]",
+    "norm_big5_char": "遝",
+    "moe_variant_id": "B05093-001",
+    "pua": "U+F88E1"
   }
 }
